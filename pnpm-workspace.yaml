@@ -3,5 +3,5 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@codetelemetry/mcp@0.6.0'
 overrides:
-  'vite@7.3.6': 7.3.7
+  'vite@7.3.6': 7.3.8
   'source-map-js@1.2.1': 1.2.2
